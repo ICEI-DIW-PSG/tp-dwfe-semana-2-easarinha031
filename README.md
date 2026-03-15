@@ -2,14 +2,14 @@
 
 ## Informações Gerais
 
-Nome:
-Matricula:
+Nome: Sara Assis Figueiredo Dias
+Matricula: 918871
 
 ## Tela de inspeção com navegador
 
 `<Coloque aqui o print da tela de inspeção do seu navegador>`
 
-
+![print](images/image.png)
 
 ## Orientações sobre Linguagem MarkDown
 

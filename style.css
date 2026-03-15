@@ -1,0 +1,75 @@
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+
+        .curriculo {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 40px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+
+        /* Cabeçalho com Foto */
+        .header {
+            display: flex;
+            align-items: center;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+        }
+
+        .foto-perfil {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%; /* Deixa a foto redonda */
+            object-fit: cover;
+            border: 3px solid #007bff;
+            margin-right: 30px;
+        }
+
+        .info-contato h1 {
+            margin: 0;
+            color: #007bff;
+            font-size: 28px;
+        }
+
+        .info-contato p {
+            margin: 5px 0;
+            font-size: 14px;
+        }
+
+        /* Seções */
+        h2 {
+            font-size: 20px;
+            color: #007bff;
+            text-transform: uppercase;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+
+        .experiencia-item {
+            margin-bottom: 15px;
+        }
+
+        .cargo {
+            font-weight: bold;
+            display: block;
+        }
+
+        .periodo {
+            font-style: italic;
+            font-size: 13px;
+            color: #666;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+    </style>
